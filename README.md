@@ -13,6 +13,7 @@ A portfolio of applied **data analytics, statistical modeling, machine learning,
 | SQL | [Air Cargo Flight Operations](04_SQL_Scripts/Air_Cargo_Analysis/README.md) | MySQL | SQL scripts, technical report |
 | Machine Learning | [Student Social Media Addiction](05_Machine_Learning_Python/Student_social_media_addiction/README.md) | Python, ML | Notebook, dataset |
 | Machine Learning | [Mercedes-Benz Greener Manufacturing](05_Machine_Learning_Python/mercedes_benz_greener_manufacturing/README.md) | Python, XGBoost | Notebook, predictions, reports |
+| Machine Learning | [Employee Turnover Prediction & Retention Decision Support](05_Machine_Learning_Python/employee_turnover_prediction/README.md) | Python, scikit-learn, K-Means, MCDA | Notebook, dataset, model evaluation |
 | Power BI | [Insurance Performance Analytics](06_PowerBI_and_Tableau/Powerbi/Insurance_Performance_Analytics/README.md) | Power BI, DAX | PBIX dashboard, screenshot, report |
 | Tableau | [Regional Sales Analysis](06_PowerBI_and_Tableau/Tableau/Regional_Sales_Analysis/README.md) | Tableau | Analysis visuals, report |
 | Tableau | [Regional Sales Comparison](06_PowerBI_and_Tableau/Tableau/Regional_Sales_Comparison/README.md) | Tableau | Comparison visuals, report |
